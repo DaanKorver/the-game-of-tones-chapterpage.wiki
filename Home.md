@@ -11,5 +11,5 @@
 
 🧭 Navigeer door deze repository heen.
 - [💻 Code](https://github.com/DaanKorver/the-game-of-tones-chapterpage)
-- [🛑 Issues](https://github.com/DaanKorver/the-game-of-tones-chapterpage/issues)
-- [🚧 Github Projects](https://github.com/DaanKorver/the-game-of-tones-chapterpage/projects)
+- [🛑 Issues](https://github.com/JustinLung/the-game-of-tones-chapterpage/issues)
+- [🚧 Github Projects](https://github.com/JustinLung/the-game-of-tones-chapterpage/projects)
